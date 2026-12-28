@@ -12,7 +12,7 @@
 <rect width="900" height="250" fill="#0F1923"/>
 <g class="s"><path d="M610 0H760L640 250H490Z" fill="#FF4655"/><path d="M780 0H815L695 250H660Z" fill="#FF4655" opacity=".45"/></g>
 <path d="M900 150V250H850Z" fill="#ECE8E1"/><path d="M24 24H64M24 24V64M24 226H64M24 226V186" stroke="#FF4655" stroke-width="3" fill="none"/>
-<text x="60" y="70" font-size="16" letter-spacing="6" fill="#FF4655">// PLAYER PROFILE</text>
+<text x="60" y="70" font-size="16" letter-spacing="6" fill="#FF4655">PLAYER PROFILE</text>
 <text class="n" x="56" y="160" font-size="100" letter-spacing="6" fill="#ECE8E1">REVI</text>
 <rect x="60" y="178" width="70" height="5" fill="#FF4655"/>
 <text x="60" y="214" font-size="20" letter-spacing="3" fill="#ECE8E1">BACKEND DEVELOPER IN TRAINING</text>
