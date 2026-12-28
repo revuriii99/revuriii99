@@ -4,32 +4,37 @@
 
 **Information Technology @ Universitas Brawijaya**
 
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/reviwileri/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTE2IDNIMTJhOC45MSA4LjkxIDAgMDAtOSA4Ljh2MTA0LjQyYTguOTEgOC45MSAwIDAwOSA4Ljc4aDEwNGE4LjkzIDguOTMgMCAwMDktOC44MVYxMS43N0E4LjkzIDguOTMgMCAwMDExNiAzek0zOS4xNyAxMDdIMjEuMDZWNDguNzNoMTguMTF6bS05LTY2LjIxYTEwLjUgMTAuNSAwIDExMTAuNDktMTAuNSAxMC41IDEwLjUgMCAwMS0xMC41NCAxMC40OHpNMTA3IDEwN0g4OC44OVY3OC42NWMwLTYuNzUtLjEyLTE1LjQ0LTkuNDEtMTUuNDRzLTEwLjg3IDcuMzYtMTAuODcgMTVWMTA3SDUwLjUzVjQ4LjczaDE3LjM2djhoLjI0YzIuNDItNC41OCA4LjMyLTkuNDEgMTcuMTMtOS40MUMxMDMuNiA0Ny4yOCAxMDcgNTkuMzUgMTA3IDc1eiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/vincentius-revi-wileri/)
+
 </div>
 
 ## `//` LOADOUT
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-FF4655?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-FF4655?style=for-the-badge&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FF4655?style=for-the-badge&logo=postgresql&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-FF4655?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF4655?style=for-the-badge&logo=laravel&logoColor=white)
+<p>
+<img src="assets/icons/java.svg" width="52" height="52" alt="Java" title="Java" />&nbsp;&nbsp;
+<img src="assets/icons/postgresql.svg" width="52" height="52" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
+<img src="assets/icons/php.svg" width="52" height="52" alt="PHP" title="PHP" />&nbsp;&nbsp;
+<img src="assets/icons/laravel.svg" width="52" height="52" alt="Laravel" title="Laravel" />&nbsp;&nbsp;
+<img src="assets/icons/sql.svg" width="52" height="52" alt="SQL" title="SQL" />
+</p>
 
-<br />
+<p>
+<img src="assets/icons/dart.svg" width="52" height="52" alt="Dart" title="Dart" />&nbsp;&nbsp;
+<img src="assets/icons/flutter.svg" width="52" height="52" alt="Flutter" title="Flutter" />&nbsp;&nbsp;
+<img src="assets/icons/kotlin.svg" width="52" height="52" alt="Kotlin" title="Kotlin" />&nbsp;&nbsp;
+<img src="assets/icons/supabase.svg" width="52" height="52" alt="Supabase" title="Supabase" />
+</p>
 
-![Dart](https://img.shields.io/badge/Dart-1F2D3A?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-1F2D3A?style=for-the-badge&logo=flutter&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-1F2D3A?style=for-the-badge&logo=kotlin&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-1F2D3A?style=for-the-badge&logo=supabase&logoColor=white)
-
-<br />
-
-![HTML5](https://img.shields.io/badge/HTML5-1F2D3A?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1F2D3A?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-1F2D3A?style=for-the-badge&logo=javascript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1F2D3A?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-1F2D3A?style=for-the-badge&logo=figma&logoColor=white)
+<p>
+<img src="assets/icons/html5.svg" width="52" height="52" alt="HTML5" title="HTML5" />&nbsp;&nbsp;
+<img src="assets/icons/css.svg" width="52" height="52" alt="CSS" title="CSS" />&nbsp;&nbsp;
+<img src="assets/icons/javascript.svg" width="52" height="52" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+<img src="assets/icons/git.svg" width="52" height="52" alt="Git" title="Git" />&nbsp;&nbsp;
+<img src="assets/icons/figma.svg" width="52" height="52" alt="Figma" title="Figma" />
+</p>
 
 </div>
 
