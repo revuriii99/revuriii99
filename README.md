@@ -18,7 +18,7 @@
 <img src="assets/icons/postgresql.svg" width="52" height="52" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
 <img src="assets/icons/php.svg" width="52" height="52" alt="PHP" title="PHP" />&nbsp;&nbsp;
 <img src="assets/icons/laravel.svg" width="52" height="52" alt="Laravel" title="Laravel" />&nbsp;&nbsp;
-<img src="assets/icons/sql.svg" width="52" height="52" alt="SQL" title="SQL" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" width="52" height="52" alt="MySQL" title="MySQL" />
 </p>
 
 <p>
