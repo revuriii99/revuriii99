@@ -24,14 +24,20 @@ const max = Math.max(1, ...days.map(d => d.contributionCount));
 const cells = cal.weeks.map((w, i) => w.contributionDays.map(d => {
   const y = 160 + new Date(d.date).getUTCDay() * 15;
   const n = d.contributionCount;
-  return `<rect x="${55 + i * 15}" y="${y}" width="12" height="12" fill="${n ? '#FF4655' : '#24323F'}" opacity="${n ? 0.35 + 0.65 * n / max : 1}"/>`;
+  return `<rect class="d" style="animation-delay:${i * 30}ms" x="${55 + i * 15}" y="${y}" width="12" height="12" fill="${n ? '#FF4655' : '#24323F'}" opacity="${n ? 0.35 + 0.65 * n / max : 1}"/>`;
 }).join('')).join('');
 const stat = (x, v, l) => text(x, 75, 40, v, '#FF4655') + text(x, 100, 13, l);
 const bars = top.map(([name, size], i) => {
   const y = 300 + i * 26, p = size / total;
-  return text(55, y + 11, 14, name) + `<rect x="200" y="${y}" width="${Math.max(3, p * 560)}" height="12" fill="#FF4655"/>` + text(780, y + 11, 14, (p * 100).toFixed(1) + '%');
+  return text(55, y + 11, 14, name) + `<rect class="b" x="200" y="${y}" width="${Math.max(3, p * 560)}" height="12" fill="#FF4655"/>` + text(780, y + 11, 14, (p * 100).toFixed(1) + '%');
 }).join('');
 writeFileSync('assets/stats.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" font-family="Impact,'Arial Narrow',sans-serif" letter-spacing="1">
+<style>
+.b{transform-box:fill-box;transform-origin:left;animation:grow 1.2s ease-out both}
+.d{animation:pop .5s ease-out both}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes pop{from{opacity:0}}
+</style>
 <rect width="900" height="450" fill="#0F1923"/><path d="M850 0H900V50Z" fill="#FF4655"/>
 ${stat(55, cal.totalContributions, 'CONTRIBUTIONS (1 YEAR)')}${stat(345, best, 'BEST STREAK (DAYS)')}${stat(635, r.totalCount, 'PUBLIC REPOS')}
 ${text(55, 145, 14, '// CONTRIBUTION MAP', '#FF4655')}${cells}
