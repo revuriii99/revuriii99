@@ -1,7 +1,7 @@
 import { writeFileSync } from 'node:fs';
 const query = `query($u:String!){user(login:$u){
  contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{contributionCount date}}}}
- repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){totalCount nodes{languages(first:10){edges{size node{name}}}}}}}`;
+ repositories(first:100,ownerAffiliations:OWNER,privacy:PUBLIC){totalCount nodes{languages(first:10){edges{size node{name}}}}}}}`;
 const res = await fetch('https://api.github.com/graphql', {
   method: 'POST',
   headers: { Authorization: `bearer ${process.env.GH_TOKEN}` },
