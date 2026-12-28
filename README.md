@@ -9,7 +9,7 @@
 
 </div>
 
-## `//` LOADOUT
+## LOADOUT
 
 <div align="center">
 
@@ -38,6 +38,6 @@
 
 </div>
 
-## `//` MATCH STATS
+## MATCH STATS
 
 <img width="100%" src="assets/stats.svg" alt="GitHub contribution stats" />
