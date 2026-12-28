@@ -15,7 +15,7 @@
 <text x="60" y="70" font-size="16" letter-spacing="6" fill="#FF4655">PLAYER PROFILE</text>
 <text class="n" x="56" y="160" font-size="100" letter-spacing="6" fill="#ECE8E1">REVI</text>
 <rect x="60" y="178" width="70" height="5" fill="#FF4655"/>
-<text x="60" y="214" font-size="20" letter-spacing="3" fill="#ECE8E1">Computer Science Student "&" Developer</text>
+<text x="60" y="214" font-size="20" letter-spacing="3" fill="#ECE8E1">Computer Science Student And Developer</text>
 <rect class="c" x="470" y="196" width="12" height="20" fill="#FF4655"/>
 <rect class="scan" width="900" height="2" fill="#ECE8E1" opacity=".18"/>
 </svg>
