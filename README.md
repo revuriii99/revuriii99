@@ -4,8 +4,8 @@
 
 **Information Technology @ Universitas Brawijaya**
 
-<a href="https://www.instagram.com/reviwileri/"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/instagram-icon.svg" width="44" height="44" alt="Instagram" /></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/vincentius-revi-wileri/"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/linkedin-icon.svg" width="44" height="44" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/reviwileri/"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Instagram.svg" width="44" height="44" alt="Instagram" /></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/vincentius-revi-wileri/"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/LinkedIn.svg" width="44" height="44" alt="LinkedIn" /></a>
 
 </div>
 
